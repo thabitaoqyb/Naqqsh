@@ -1,0 +1,9 @@
+{
+  "hrnq@gmail.com": {
+    "name": "HR Test Employee",
+    "agent": "hr",
+    "department": "Human Resources",
+    "passwordHash": "scrypt$4938c472497fbb1fb459bac117d2d213$f99a1e0d6f36bf25f77f4006995feff47cfc597f2fd4b79e2af0e44d558678d3",
+    "role": "employee"
+  }
+}

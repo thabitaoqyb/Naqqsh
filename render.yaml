@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ai-portal
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: FORCE_SECURE_COOKIE
+        value: "true"
+      - key: N8N_HR_WEBHOOK
+        value: https://thabit-nq.app.n8n.cloud/webhook/agent-HR

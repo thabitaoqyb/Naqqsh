@@ -1,0 +1,12 @@
+{
+  "name": "naqqash-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure employee portal with server-side n8n HR production webhook routing",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
