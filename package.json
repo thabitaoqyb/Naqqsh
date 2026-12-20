@@ -1,0 +1,8 @@
+{
+  "name": "naqqash-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Naqqash AI portal: login + chat UI + secure proxy to n8n agents",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
